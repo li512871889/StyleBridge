@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.DS_Store
+data/
+runs/
+*.pt
+*.h5
+*.pkl
+*.csv
+*.log
