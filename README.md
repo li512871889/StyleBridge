@@ -81,3 +81,7 @@ The scripts contain StyleBridge, pooling, the joint confusion matrix and filter-
 ## Data
 
 The gastric slides and their features are not part of this repository. Please cite the CrowdGleason and PANDA articles when you use those data.
+
+## Licence
+
+The code is released under the [MIT licence](LICENSE). The data sets and the UNI2-h encoder have their own licences.
